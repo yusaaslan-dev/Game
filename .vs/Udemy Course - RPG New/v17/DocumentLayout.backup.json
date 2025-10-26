@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemy_reaper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy_reaper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|e:\\unity projects\\projects - courses\\udemy course - rpg new\\assets\\scripts\\enemy\\enemy_reaperspell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy_reaperspell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|e:\\unity projects\\projects - courses\\udemy course - rpg new\\assets\\scripts\\entity\\entity_combat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entity\\entity_combat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|e:\\unity projects\\projects - courses\\udemy course - rpg new\\assets\\scripts\\enemy\\enemy_archerelfarrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy_archerelfarrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|e:\\unity projects\\projects - courses\\udemy course - rpg new\\assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperspellcaststate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperspellcaststate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperteleportstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperteleportstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemy_mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy_mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperbattlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyreaperstate\\enemy_reaperbattlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemymagestate\\enemy_mageretreatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemymagestate\\enemy_mageretreatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemy_reaperanimationtriggers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy_reaperanimationtriggers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemy_animationtriggers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy_animationtriggers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\entity\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entity\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\assets\\scripts\\enemy\\enemystates\\enemy_battlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0653F-4C27-A2E8-A4D0-DDA59BA58F15}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemystates\\enemy_battlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Entity_Combat.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Entity\\Entity_Combat.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entity\\Entity_Combat.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Entity\\Entity_Combat.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entity\\Entity_Combat.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAD4AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T09:04:42.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enemy_ArcherElfArrow.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_ArcherElfArrow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy_ArcherElfArrow.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_ArcherElfArrow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy_ArcherElfArrow.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwB0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:57:05.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enemy_ReaperSpell.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_ReaperSpell.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy_ReaperSpell.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_ReaperSpell.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy_ReaperSpell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:56:19.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enemy_Mage.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_Mage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy_Mage.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_Mage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy_Mage.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwDMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:41:25.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enemy_ReaperSpellCastState.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperSpellCastState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperSpellCastState.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperSpellCastState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperSpellCastState.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:37:58.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:19:55.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Enemy_MageRetreatState.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyMageState\\Enemy_MageRetreatState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyMageState\\Enemy_MageRetreatState.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyMageState\\Enemy_MageRetreatState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyMageState\\Enemy_MageRetreatState.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:19:43.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Enemy_ReaperAnimationTriggers.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_ReaperAnimationTriggers.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy_ReaperAnimationTriggers.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_ReaperAnimationTriggers.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy_ReaperAnimationTriggers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:11:02.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Enemy_AnimationTriggers.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_AnimationTriggers.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy_AnimationTriggers.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_AnimationTriggers.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy_AnimationTriggers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:10:40.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Entity\\Entity.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entity\\Entity.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Entity\\Entity.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entity\\Entity.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T08:00:40.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Enemy_BattleState.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyStates\\Enemy_BattleState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyStates\\Enemy_BattleState.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyStates\\Enemy_BattleState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyStates\\Enemy_BattleState.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T06:16:37.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enemy_Reaper.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_Reaper.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy_Reaper.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\Enemy_Reaper.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy_Reaper.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAGMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T06:11:22.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enemy_ReaperTeleportState.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperTeleportState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperTeleportState.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperTeleportState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperTeleportState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T06:10:11.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enemy_ReaperBattleState.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperBattleState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperBattleState.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperBattleState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperBattleState.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T06:09:39.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Enemy_ReaperAttackState.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperAttackState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperAttackState.cs",
+              "ToolTip": "E:\\Unity Projects\\Projects - Courses\\Udemy Course - RPG New\\Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperAttackState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyReaperState\\Enemy_ReaperAttackState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T06:08:45.897Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
